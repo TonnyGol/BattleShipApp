@@ -1,28 +1,42 @@
 {
   "MqttBrokerIp": "broker.hivemq.com",
   "MqttTopics": {
-    "MessagesReceive": "Red_pc_out",
-    "I_am_alive": "Red_pc_in",
-    "PlayFlow": "PlayFlow",
+    "MessagesReceive": "Blue_pc_out",
+    "BlockRecive": "/INPUT_BATTLEHIPS_GRID_A_in",
+    "BlockSend": "/INPUT_BATTLEHIPS_GRID_A_out",
+    "PluginTopic": "Plugin_in",
+    "PlayFlow": "Main_Console_A_out",
     "EnemyTeamTablet": "redAttackPanel",
-    "EnemyTeam": "Blue_pc_out",
-    "Led": "addressable"
+    "EnemyTeam": "Red_pc_out",
+    "I_am_alive": "Main_Console_A_in",
+    "Led": "/ADDR_A_out"
   },
   "MqttMessages": {
-    "I_am_alive": "I_am_alive",
+    "I_am_alive": "i_am_alive",
     "Reset": "ACTION,reset@",
-    "StartIntro": "run",
+    "StartIntro": "MovieTime",
     "Skip": "skip",
+    "PlacementStart": "placement_ships",
+    "GameStart": "GameStarting",
     "ShipPlaced": "ship_done",
-    "TeamReady": "ships_done",
-    "GameStart": "gameStartin",
+    "TeamReady": "win,shipsPlacedA",
     "ShieldPuzzel": "shield",
     "StrategicPuzzel": "strategy",
-    "FixPartsPuzzel":  "destroyed_fix"
+    "FixPartsPuzzel": "destroyed_fix",
+    "CaptainVideo": "captain_video"
   },
-  "ClientIdPrefix": "BattleShipPlayer2",
+  "ClientIdPrefix": "team1",
   "Scores": {
-    "AttackScore": "5",
-    "DestroyScore": "50"
-  }
+    "AttackScore": "100",
+    "DestroyScore": "250"
+  },
+  "GameDurationMinutes": 55,
+  "StrategyClueDurationSeconds": 4,
+  "WinMessage": "win,win A",
+  "LoseMessage": "win,lose A",
+  "TieMessage": "win,תיקו א[]",
+  "PlacementErrorMessage": "play_music,A_SFX,Bad_mapping",
+  "PlacementVideoDurationSeconds": 15,
+  "TransitionDurationSeconds": 20,
+  "BoardCheckIntervalSeconds": 5
 }

@@ -361,3 +361,7 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+# Added: archives, Mac junk, IDE settings
+*.zip
+._*
+.idea/
