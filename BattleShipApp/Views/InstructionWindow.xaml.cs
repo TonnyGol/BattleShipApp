@@ -1,6 +1,6 @@
 ﻿using System.Windows;
 
-namespace BattleShipApp
+namespace BattleShipApp.Views
 {
     public partial class InstructionsWindow : Window
     {

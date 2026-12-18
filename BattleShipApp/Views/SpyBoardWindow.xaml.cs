@@ -2,7 +2,7 @@
 using System.Windows.Media;
 using System.Windows.Shapes;
 
-namespace BattleshipGame
+namespace BattleShipApp.Views
 {
     public partial class SpyBoardWindow : Window
     {

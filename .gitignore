@@ -365,3 +365,6 @@ FodyWeavers.xsd
 *.zip
 ._*
 .idea/
+
+# Local-only tools
+ControlPanel/

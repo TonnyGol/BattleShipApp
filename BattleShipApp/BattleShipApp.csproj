@@ -351,7 +351,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <Compile Update="AppConfig.cs">
+    <Compile Update="Config\AppConfig.cs">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </Compile>
   </ItemGroup>

@@ -6,7 +6,7 @@ using System.Text;
 using System.Threading;
 using System.Threading.Tasks;
 
-namespace BattleShipApp 
+namespace BattleShipApp.Messaging
 {
     public class MqttService
     {

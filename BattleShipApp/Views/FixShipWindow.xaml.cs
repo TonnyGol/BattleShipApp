@@ -3,7 +3,7 @@ using System.Windows.Controls;
 using System.Windows.Media;
 using System.Windows.Media.Animation;
 
-namespace BattleshipGame
+namespace BattleShipApp.Views
 {
     public partial class FixShipWindow : Window
     {
@@ -17,7 +17,7 @@ namespace BattleshipGame
             this.Closing += FixShipWindow_Closing;
         }
 
-        private void FixShipWindow_Closing(object sender, System.ComponentModel.CancelEventArgs e)
+        private void FixShipWindow_Closing(object? sender, System.ComponentModel.CancelEventArgs e)
         {
             if (!_isClosing)
             {

@@ -3,7 +3,7 @@ using System.Windows.Controls;
 using System.Windows.Media;
 using System.Windows.Media.Animation;
 
-namespace BattleShipApp
+namespace BattleShipApp.Views
 {
     public partial class ShieldClueWindow : Window
     {
@@ -22,7 +22,7 @@ namespace BattleShipApp
             this.Closing += ShieldClueWindow_Closing;
         }
 
-        private void ShieldClueWindow_Closing(object sender, System.ComponentModel.CancelEventArgs e)
+        private void ShieldClueWindow_Closing(object? sender, System.ComponentModel.CancelEventArgs e)
         {
             if (!_isClosing)
             {

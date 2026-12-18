@@ -1,4 +1,4 @@
-namespace BattleShipApp
+namespace BattleShipApp.Config
 {
     public class AppConfig
     {

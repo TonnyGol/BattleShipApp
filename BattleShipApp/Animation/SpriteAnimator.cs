@@ -5,7 +5,7 @@ using System.Windows.Media.Imaging;
 using System.Windows.Threading;
 using System.Xml.Linq;
 
-namespace BattleShipApp
+namespace BattleShipApp.Animation
 {
     internal class SpriteAnimator
     {
@@ -47,7 +47,7 @@ namespace BattleShipApp
 
 
 
-        public void Play(Border targetElement, Action onComplete = null)
+        public void Play(Border targetElement, Action? onComplete = null)
         {
             if (_frames.Count == 0) return;
 
