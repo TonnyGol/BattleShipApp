@@ -80,24 +80,6 @@ namespace BattleShipApp
             _windowsHiddenByCaptain.Clear();
         }
 
-        // Test keys: send the console's commands to ourselves.
-        private async void Window_KeyDown(object sender, KeyEventArgs e)
-        {
-            string? command = e.Key switch
-            {
-                Key.S => "run",
-                Key.R => "ACTION,reset@",
-                Key.Space => "skip",
-                Key.A => "placement_ships",
-                _ => null
-            };
-
-            if (command != null)
-                await _mqtt.PublishAsync(_config.MqttTopics["PlayFlow"], command);
-            else if (e.Key == Key.Escape)
-                Close();
-        }
-
         // IGameView: INTRO & PLACEMENT
         // ------------------------
 
